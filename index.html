@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stock Prompt Builder v2.7</title>
+<title>Stock Prompt Builder v3.3</title>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Literata:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -891,7 +891,7 @@ body::before {
 
   <!-- HEADER -->
   <div class="header">
-    <div class="header-eyebrow" id="hdr-eyebrow">Prompt Builder · v2.7</div>
+    <div class="header-eyebrow" id="hdr-eyebrow">Prompt Builder · v3.3</div>
     <h1>Stock Analysis</h1>
     <div class="header-sub" id="hdr-tagline">Введи тикер — получи промпт для своего ИИ</div>
   </div>
@@ -1107,32 +1107,27 @@ body::before {
         </div>
       </div>
 
-      <!-- ── GPT panel — button-aware (v2.7) ── -->
+      <!-- ── GPT panel — button-aware (v3.3) ── -->
       <div id="files-gpt" style="display:none">
         <div class="system-panel-title" id="title-gpt">Файлы ChatGPT Projects (по этапам)</div>
 
         <!-- DEEP -->
         <div class="gpt-step-panel" id="gpt-step-deep">
-          <div class="gpt-step-label" id="gpt-lbl-deep">📁 Проект: Deep — бизнес-снэпшот</div>
+          <div class="gpt-step-label" id="gpt-lbl-deep">📁 Проект: Deep — business snapshot</div>
           <div class="file-checks">
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">business-snapshot.md</span>
-              <span class="file-req-badge">обязателен</span>
-            </div>
-            <div class="file-check-row gpt-info-row">
-              <div class="file-check-box static">●</div>
-              <span class="file-check-name">nsm.md · ksf.md · thiel-moat.md</span>
-              <span class="file-req-badge">обязателен</span>
-            </div>
-            <div class="file-check-row gpt-info-row">
-              <div class="file-check-box static">●</div>
-              <span class="file-check-name">price-power.md · life-cycle.md · valuation.md</span>
+              <span class="file-check-name">14_business_snapshot_engine.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">06_company_card.md · 07_context_card_BASE.md</span>
+              <span class="file-check-name">15_screening_and_business_quality_engine.md</span>
+              <span class="file-opt-badge">по ситуации</span>
+            </div>
+            <div class="file-check-row gpt-info-row">
+              <div class="file-check-box static opt">○</div>
+              <span class="file-check-name">06_company_analysis_workspace.md · 07_context_system.md</span>
               <span class="file-opt-badge">опционально</span>
             </div>
             <div class="file-check-row gpt-info-row">
@@ -1145,31 +1140,31 @@ body::before {
 
         <!-- QUANT -->
         <div class="gpt-step-panel" id="gpt-step-quant" style="display:none">
-          <div class="gpt-step-label" id="gpt-lbl-quant">📁 Проект: Quant — технический анализ</div>
+          <div class="gpt-step-label" id="gpt-lbl-quant">📁 Проект: Quant — stock report</div>
           <div class="file-checks">
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">risk-metrics.md · mispricing.md</span>
+              <span class="file-check-name">20_stock_report_master.md</span>
+              <span class="file-req-badge">оркестратор</span>
+            </div>
+            <div class="file-check-row gpt-info-row">
+              <div class="file-check-box static">●</div>
+              <span class="file-check-name">15_ · 17_ · 18_ · 16_ · 19_ engines</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">rop-valuation.md · beta-stress-irr.md · eureka-test.md</span>
+              <span class="file-check-name">03_ · 06_ · 07_ · 08_ state files</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">options-constructor.md · trade-plan.md</span>
+              <span class="file-check-name">04_portfolio_snapshot.md</span>
               <span class="file-opt-badge">опционально</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">investment-constitution.md</span>
-              <span class="file-opt-badge">опционально</span>
-            </div>
-            <div class="file-check-row gpt-info-row">
-              <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">biological-moat.md · fallen-angel.md · halo-screener.md</span>
+              <span class="file-check-name">21_options_strategy_engine.md · 22_options_market_metrics.md</span>
               <span class="file-opt-badge">по ситуации</span>
             </div>
           </div>
@@ -1177,31 +1172,31 @@ body::before {
 
         <!-- FINAL -->
         <div class="gpt-step-panel" id="gpt-step-final" style="display:none">
-          <div class="gpt-step-label" id="gpt-lbl-final">📁 Проект: Final — финальный гейт</div>
+          <div class="gpt-step-label" id="gpt-lbl-final">📁 Проект: Final — final verdict</div>
           <div class="file-checks">
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">02_investor_passport.md · 03_investment_constitution.md</span>
+              <span class="file-check-name">23_final_verdict_card.md · 03_investment_constitution.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">04_portfolio_snapshot.md · 07_context_card.md</span>
+              <span class="file-check-name">04_portfolio_snapshot.md · 06_company_analysis_workspace.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">10_decision_journal.md · 12_quality_gates.md</span>
+              <span class="file-check-name">07_context_system.md · 08_scenario_map.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">13_roh_scoreboard.md · 14_alerts_builder.md</span>
+              <span class="file-check-name">09_final_report.md · 10_decision_journal.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">06_company_card_{ticker}.md · 08_scenario_map_{ticker}.md</span>
+              <span class="file-check-name">19_execution_and_derivatives_engine.md · 02_investor_passport.md</span>
               <span class="file-opt-badge">опционально</span>
             </div>
           </div>
@@ -1209,22 +1204,32 @@ body::before {
 
         <!-- TRADE -->
         <div class="gpt-step-panel" id="gpt-step-trade" style="display:none">
-          <div class="gpt-step-label" id="gpt-lbl-trade">📁 Проект: Trade — исполнение</div>
+          <div class="gpt-step-label" id="gpt-lbl-trade">📁 Проект: Trade — execution</div>
           <div class="file-checks">
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static">●</div>
-              <span class="file-check-name">trade-plan.md</span>
+              <span class="file-check-name">19_execution_and_derivatives_engine.md · 03_investment_constitution.md</span>
+              <span class="file-req-badge">обязателен</span>
+            </div>
+            <div class="file-check-row gpt-info-row">
+              <div class="file-check-box static">●</div>
+              <span class="file-check-name">04_portfolio_snapshot.md · 08_scenario_map.md</span>
+              <span class="file-req-badge">обязателен</span>
+            </div>
+            <div class="file-check-row gpt-info-row">
+              <div class="file-check-box static">●</div>
+              <span class="file-check-name">10_decision_journal.md</span>
               <span class="file-req-badge">обязателен</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">options-constructor.md · risk-metrics.md</span>
+              <span class="file-check-name">09_final_report.md</span>
               <span class="file-opt-badge">опционально</span>
             </div>
             <div class="file-check-row gpt-info-row">
               <div class="file-check-box static opt">○</div>
-              <span class="file-check-name">investment-constitution.md</span>
-              <span class="file-opt-badge">опционально</span>
+              <span class="file-check-name">21_options_strategy_engine.md · 22_options_market_metrics.md</span>
+              <span class="file-opt-badge">по ситуации</span>
             </div>
           </div>
         </div>
@@ -1239,19 +1244,25 @@ body::before {
           <label class="file-check-row">
             <input type="checkbox" id="m01" onchange="onFilesChange()">
             <div class="file-check-box">✓</div>
-            <span class="file-check-name">01_pravila.docx</span>
+            <span class="file-check-name">gem_1_SYSTEM_AND_GOVERNANCE.md</span>
             <span class="file-req-badge">обязателен</span>
           </label>
           <label class="file-check-row">
             <input type="checkbox" id="m02" onchange="onFilesChange()">
             <div class="file-check-box">✓</div>
-            <span class="file-check-name">02_portfel.docx</span>
+            <span class="file-check-name">gem_2_PORTFOLIO_AND_DISCIPLINE.md</span>
             <span class="file-req-badge">обязателен</span>
           </label>
           <label class="file-check-row">
             <input type="checkbox" id="m03" onchange="onFilesChange()">
             <div class="file-check-box">✓</div>
-            <span class="file-check-name">03_analitika.docx</span>
+            <span class="file-check-name">gem_3_ANALYSIS_TEMPLATES.md</span>
+            <span class="file-req-badge">обязателен</span>
+          </label>
+          <label class="file-check-row">
+            <input type="checkbox" id="m04" onchange="onFilesChange()">
+            <div class="file-check-box">✓</div>
+            <span class="file-check-name">gem_4_ANALYTICAL_SKILLS.md</span>
             <span class="file-req-badge">обязателен</span>
           </label>
         </div>
@@ -1380,7 +1391,7 @@ body::before {
       </div>
     </div>
 
-    <!-- ACTION BAR: Снэпшот | Собрать | Судья -->
+    <!-- ACTION BAR: Snapshot | Stock Report | Final Verdict -->
     <div class="action-bar">
       <button class="action-btn action-btn--snap" id="snap-bar-btn" onclick="buildSnapshotPrompt()">
         <span>🔍</span><span id="snap-bar-label">Бизнес-снэпшот</span>
@@ -1389,23 +1400,23 @@ body::before {
         <span id="btn-label">Stock Report</span><span>→</span>
       </button>
       <button class="action-btn action-btn--judge" id="judge-bar-btn" onclick="buildJudgePrompt()">
-        <span>⚖</span><span id="judge-bar-label">Промпт судьи</span>
+        <span>⚖</span><span id="judge-bar-label">Final Verdict</span>
       </button>
     </div>
 
-    <!-- TRADE PLAN button — v2.7 -->
+    <!-- TRADE PLAN button — v3.3 -->
     <div class="action-bar-trade">
       <button class="action-btn action-btn--trade" id="trade-bar-btn" onclick="buildTradePrompt()">
         <span>&#x1F4CB;</span><span id="trade-bar-label">&#x421;&#x434;&#x435;&#x43B;&#x43A;&#x430; &#x2014; &#x442;&#x43E;&#x440;&#x433;&#x43E;&#x432;&#x44B;&#x439; &#x43F;&#x43B;&#x430;&#x43D;</span>
       </button>
-      <div class="trade-prereq-hint" id="trade-prereq-hint">⚠ Сначала запусти Stock Report — Trade Plan использует его результаты как вход.</div>
+      <div class="trade-prereq-hint" id="trade-prereq-hint">⚠ Сначала запусти Final Verdict — Trade Plan использует утверждённый handoff как вход.</div>
     </div>
 
     <!-- Template prompt button removed in v2.7 -->
 
     <!-- SNAPSHOT PANEL removed in v2.0 — button builds prompt directly -->
 
-    <!-- JUDGE PANEL removed in v2.7 — button builds prompt directly with placeholder -->
+    <!-- JUDGE PANEL removed in v3.3 — button builds prompt directly with placeholder -->
 
   </div>
 
@@ -1425,7 +1436,7 @@ body::before {
 
   <div class="footer">
     <span id="footer-main">Скопируй промпт → вставь в Claude, ChatGPT или любой другой ИИ</span><br>
-    <span id="footer-sub">ИИ сам найдёт актуальные данные · v2.7</span>
+    <span id="footer-sub">ИИ сам найдёт актуальные данные · v3.3</span>
   </div>
 
 </div>
@@ -1437,7 +1448,7 @@ let uiLang = 'en';
 
 const STRINGS = {
 ru: {
-  eyebrow: 'Prompt Builder · v2.7',
+  eyebrow: 'Prompt Builder · v3.3',
   tagline: 'Введи тикер — получи промпт для своего ИИ',
   lbl_model: 'ИИ-ассистент',
   cap_claude: 'Project · файлы',
@@ -1465,10 +1476,10 @@ ru: {
   lbl_sys: 'Моя инвест-система',
   title_claude: 'Какие файлы подключены в Claude Project?',
   title_gpt: 'Файлы ChatGPT Projects (по этапам)',
-  gpt_lbl_deep:  '📁 Проект: Deep — бизнес-снэпшот',
-  gpt_lbl_quant: '📁 Проект: Quant — технический анализ',
-  gpt_lbl_final: '📁 Проект: Final — финальный гейт',
-  gpt_lbl_trade: '📁 Проект: Trade — исполнение',
+  gpt_lbl_deep:  '📁 Проект: Deep — business snapshot',
+  gpt_lbl_quant: '📁 Проект: Quant — stock report',
+  gpt_lbl_final: '📁 Проект: Final — final verdict',
+  gpt_lbl_trade: '📁 Проект: Trade — execution',
   gpt_step_hint: '↑ Раздел обновляется автоматически после нажатия кнопки этапа',
   title_gem: 'Какие файлы подключены в Gem (База знаний)?',
   req: 'обязателен', opt_badge: 'опционально',
@@ -1489,7 +1500,7 @@ ru: {
   btn_copy: 'Скопировать', copied: 'Скопировано ✓',
   out_empty: 'Заполните форму и нажмите «Собрать промпт»',
   footer_main: 'Скопируй промпт → вставь в Claude, ChatGPT или любой другой ИИ',
-  footer_sub: 'ИИ сам найдёт актуальные данные · v2.7',
+  footer_sub: 'ИИ сам найдёт актуальные данные · v3.3',
   // Промпт-строки
   p_ticker: 'ТИКЕР', p_goal: 'ЦЕЛЬ', p_role: 'МОЯ РОЛЬ', p_horizon: 'ГОРИЗОНТ',
   p_bmk: 'БЕНЧМАРК (ALPHA-GATE)', p_dd: 'ДОПУСТИМАЯ ПРОСАДКА ПО ПОЗИЦИИ',
@@ -1557,14 +1568,14 @@ ru: {
   snap_s7_4:       '7d. Нерешённые вопросы (3–5): «Неизвестно: [вопрос]. Где искать: [источник].»',
   // Judge UI
   judge_bar:       'Промпт судьи',
-  judge_bar_gpt:   'Final · Финальный',
-  judge_toggle:    'Промпт Судьи · разобрать готовый отчёт',
+  judge_bar_gpt:   'Final · Final Verdict',
+  judge_toggle:    'Final Verdict · собрать официальную карточку решения',
   judge_lbl_paste: 'Вставь готовый анализ',
   judge_hint:      'Скопируй ответ ИИ после основного промпта и вставь сюда. Судья атакует допущения, ищет смещения и проверяет математику.',
   judge_ph:        'Вставь сюда готовый отчёт ИИ...',
   judge_btn:       '⚖ Собрать промпт Судьи',
   judge_badge:     'Судья',
-  // Trade plan UI (v2.7)
+  // Trade plan UI (v3.3)
   trade_bar:       'Сделка — торговый план',
   trade_badge:     'Сделка',
   trade_hint:      'Промпт для составления торгового плана v2.0 — исполнительный документ на основе завершённого анализа.',
@@ -1590,11 +1601,11 @@ ru: {
   trade_r3:        '• ЗАПРЕЩЕНО: «вероятно», «возможно», «может» без явного условия (if X → Y).',
   trade_r4:        '• size_shares == 0 → BLOCKED_ZERO_SIZE. TTL 30 дней.',
   trade_r5:        '• Null input field → omit alert. Не фабриковать TA-уровни.',
-  trade_prereq:    '⚠ Сначала запусти Stock Report — Trade Plan использует его результаты как вход.',
+  trade_prereq:    '⚠ Сначала запусти Final Verdict — Trade Plan использует утверждённый handoff как вход.',
   trade_fallback:  '── FALLBACK (если результатов Stock Report нет) ──\nЕсли в диалоге нет результатов Stock Report / оценки позиции / MPS:\n1. Найди текущую цену {TICKER} через web search.\n2. Найди консенсус-оценки аналитиков (target price range) → аппроксимируй fv_ring: pess = min target × 0.85, real_lo = min target, mid = median target, real_hi = max target, opt = max target × 1.15.\n3. Найди ATR(14) через доступные источники.\n4. Запроси у пользователя ТОЛЬКО: role, aum_usd, entry.method, portfolio caps (или используй defaults: role_cap=5%, global_cap=10%, current_weight=0%).\n5. Basket определи по профилю компании (Rocket / Steady-Compounder / etc).\n6. Отметь в YAML: audit.data_source = "fallback_consensus" — НЕ собственная модель оценки.\n7. Добавь warning: WARNING_FALLBACK_DATA — план построен на консенсусе аналитиков, а не на полном Stock Report.',
 },
 en: {
-  eyebrow: 'Prompt Builder · v2.7',
+  eyebrow: 'Prompt Builder · v3.3',
   tagline: 'Enter ticker — get a prompt for your AI',
   lbl_model: 'AI assistant',
   cap_claude: 'Project · files',
@@ -1623,8 +1634,8 @@ en: {
   title_claude: 'Which files are in your Claude Project?',
   title_gpt: 'ChatGPT Projects — files by step',
   gpt_lbl_deep:  '📁 Project: Deep — business snapshot',
-  gpt_lbl_quant: '📁 Project: Quant — technical analysis',
-  gpt_lbl_final: '📁 Project: Final — final gate',
+  gpt_lbl_quant: '📁 Project: Quant — stock report',
+  gpt_lbl_final: '📁 Project: Final — final verdict',
   gpt_lbl_trade: '📁 Project: Trade — execution',
   gpt_step_hint: '↑ Section updates automatically when you click a step button',
   title_gem: 'Which files are in your Gem (Knowledge base)?',
@@ -1646,7 +1657,7 @@ en: {
   btn_copy: 'Copy', copied: 'Copied ✓',
   out_empty: 'Fill in the form and click "Build prompt"',
   footer_main: 'Copy prompt → paste into Claude, ChatGPT or any other AI',
-  footer_sub: 'AI will find current data · v2.7',
+  footer_sub: 'AI will find current data · v3.3',
   p_ticker: 'TICKER', p_goal: 'GOAL', p_role: 'MY ROLE', p_horizon: 'HORIZON',
   p_bmk: 'BENCHMARK (ALPHA-GATE)', p_dd: 'MAX DRAWDOWN PER POSITION',
   p_weight: 'CURRENT PORTFOLIO WEIGHT',
@@ -1713,14 +1724,14 @@ en: {
   snap_s7_4:       '7d. Unresolved questions (3–5): "Unknown: [question]. Where to look: [source]."',
   // Judge UI
   judge_bar:       'Judge prompt',
-  judge_bar_gpt:   'Final · Judge Prompt',
-  judge_toggle:    'Judge prompt · audit the existing report',
+  judge_bar_gpt:   'Final · Final Verdict',
+  judge_toggle:    'Final Verdict · render the official decision card',
   judge_lbl_paste: 'Paste the completed analysis',
   judge_hint:      'Copy the AI response from your main prompt and paste it here. The Judge attacks assumptions, hunts biases, and checks the math.',
   judge_ph:        'Paste the AI report here...',
   judge_btn:       '⚖ Build Judge prompt',
   judge_badge:     'Judge',
-  // Trade plan UI (v2.7)
+  // Trade plan UI (v3.3)
   trade_bar:       'Trade Plan',
   trade_badge:     'Trade',
   trade_hint:      'A prompt for building a trade plan v2.0 — execution document based on completed analysis.',
@@ -1746,11 +1757,11 @@ en: {
   trade_r3:        '• FORBIDDEN: "probably", "possibly", "may" without explicit conditional (if X → Y).',
   trade_r4:        '• size_shares == 0 → BLOCKED_ZERO_SIZE. TTL 30 days.',
   trade_r5:        '• Null input field → omit alert. Do not fabricate TA levels.',
-  trade_prereq:    '⚠ Run Stock Report first — Trade Plan uses its results as input.',
+  trade_prereq:    '⚠ Run Final Verdict first — Trade Plan uses the approved handoff as input.',
   trade_fallback:  '── FALLBACK (if no Stock Report data) ──\nIf no Stock Report / position sizing / MPS results are in the conversation:\n1. Find current {TICKER} price via web search.\n2. Find analyst consensus estimates (target price range) → approximate fv_ring: pess = min target × 0.85, real_lo = min target, mid = median target, real_hi = max target, opt = max target × 1.15.\n3. Find ATR(14) from available sources.\n4. Ask user ONLY: role, aum_usd, entry.method, portfolio caps (or use defaults: role_cap=5%, global_cap=10%, current_weight=0%).\n5. Determine basket from company profile (Rocket / Steady-Compounder / etc).\n6. Mark in YAML: audit.data_source = "fallback_consensus" — NOT a proprietary valuation model.\n7. Add warning: WARNING_FALLBACK_DATA — plan built on analyst consensus, not a full Stock Report.',
 },
 uk: {
-  eyebrow: 'Prompt Builder · v2.7',
+  eyebrow: 'Prompt Builder · v3.3',
   tagline: 'Введи тикер — отримай промпт для свого ШІ',
   lbl_model: 'ШІ-асистент',
   cap_claude: 'Project · файли',
@@ -1778,10 +1789,10 @@ uk: {
   lbl_sys: 'Моя інвест-система',
   title_claude: 'Які файли підключені у Claude Project?',
   title_gpt: 'Файли ChatGPT Projects (за етапами)',
-  gpt_lbl_deep:  '📁 Проект: Deep — бізнес-снепшот',
-  gpt_lbl_quant: '📁 Проект: Quant — технічний аналіз',
-  gpt_lbl_final: '📁 Проект: Final — фінальний гейт',
-  gpt_lbl_trade: '📁 Проект: Trade — виконання',
+  gpt_lbl_deep:  '📁 Проект: Deep — business snapshot',
+  gpt_lbl_quant: '📁 Проект: Quant — stock report',
+  gpt_lbl_final: '📁 Проект: Final — final verdict',
+  gpt_lbl_trade: '📁 Проект: Trade — execution',
   gpt_step_hint: '↑ Розділ оновлюється автоматично після натискання кнопки етапу',
   title_gem: 'Які файли підключені у Gem (База знань)?',
   req: "обов'язковий", opt_badge: 'опціонально',
@@ -1802,7 +1813,7 @@ uk: {
   btn_copy: 'Скопіювати', copied: 'Скопійовано ✓',
   out_empty: "Заповни форму та натисни «Зібрати промпт»",
   footer_main: 'Скопіюй промпт → встав у Claude, ChatGPT або будь-який інший ШІ',
-  footer_sub: 'ШІ сам знайде актуальні дані · v2.7',
+  footer_sub: 'ШІ сам знайде актуальні дані · v3.3',
   p_ticker: 'ТИКЕР', p_goal: 'ЦІЛЬ', p_role: 'МОЯ РОЛЬ', p_horizon: 'ГОРИЗОНТ',
   p_bmk: 'БЕНЧМАРК (ALPHA-GATE)', p_dd: 'ДОПУСТИМА ПРОСАДКА ПО ПОЗИЦІЇ',
   p_weight: 'ПОТОЧНА ЧАСТКА В ПОРТФЕЛІ',
@@ -1869,14 +1880,14 @@ uk: {
   snap_s7_4:       '7d. Невирішені питання (3–5): «Невідомо: [питання]. Де шукати: [джерело].»',
   // Judge UI
   judge_bar:       'Промпт судді',
-  judge_bar_gpt:   'Final · Фінальний',
-  judge_toggle:    'Промпт Судді · розібрати готовий звіт',
+  judge_bar_gpt:   'Final · Final Verdict',
+  judge_toggle:    'Final Verdict · зібрати офіційну картку рішення',
   judge_lbl_paste: 'Встав готовий аналіз',
   judge_hint:      'Скопіюй відповідь ШІ після основного промпту і встав сюди. Суддя атакує припущення, шукає зміщення і перевіряє математику.',
   judge_ph:        'Встав сюди готовий звіт ШІ...',
   judge_btn:       '⚖ Зібрати промпт Судді',
   judge_badge:     'Суддя',
-  // Trade plan UI (v2.7)
+  // Trade plan UI (v3.3)
   trade_bar:       'Угода — торговий план',
   trade_badge:     'Угода',
   trade_hint:      'Промпт для складання торгового плану v2.0 — виконавчий документ на основі завершеного аналізу.',
@@ -1902,7 +1913,7 @@ uk: {
   trade_r3:        '• ЗАБОРОНЕНО: «вірогідно», «можливо», «може» без явної умови (if X → Y).',
   trade_r4:        '• size_shares == 0 → BLOCKED_ZERO_SIZE. TTL 30 днів.',
   trade_r5:        '• Null input field → omit alert. Не фабрикувати TA-рівні.',
-  trade_prereq:    '⚠ Спочатку запусти Stock Report — Trade Plan використовує його результати як вхід.',
+  trade_prereq:    '⚠ Спочатку запусти Final Verdict — Trade Plan використовує затверджений handoff як вхід.',
   trade_fallback:  '── FALLBACK (якщо результатів Stock Report немає) ──\nЯкщо в діалозі немає результатів Stock Report / оцінки позиції / MPS:\n1. Знайди поточну ціну {TICKER} через web search.\n2. Знайди консенсус-оцінки аналітиків (target price range) → апроксимуй fv_ring: pess = min target × 0.85, real_lo = min target, mid = median target, real_hi = max target, opt = max target × 1.15.\n3. Знайди ATR(14) через доступні джерела.\n4. Запитай у користувача ТІЛЬКИ: role, aum_usd, entry.method, portfolio caps (або використай defaults: role_cap=5%, global_cap=10%, current_weight=0%).\n5. Basket визнач за профілем компанії (Rocket / Steady-Compounder / etc).\n6. Позначи в YAML: audit.data_source = "fallback_consensus" — НЕ власна модель оцінки.\n7. Додай warning: WARNING_FALLBACK_DATA — план побудований на консенсусі аналітиків, а не на повному Stock Report.',
 }
 };
@@ -1928,7 +1939,7 @@ function setLang(l) {
   // Horizon placeholder
   const hp = document.getElementById('horizon');
   if (hp) hp.placeholder = s('ph_horizon');
-  // Judge textarea removed in v2.7
+  // Judge textarea removed in v3.3
   onFieldChange();
 }
 
@@ -1970,7 +1981,7 @@ function applyLang() {
     'snap-bar-label':'snapshot_bar',
     // Judge bar button
     'judge-bar-label':'judge_bar',
-    // Trade bar button (v2.7)
+    // Trade bar button (v3.3)
     'trade-bar-label':'trade_bar',
     'trade-prereq-hint':'trade_prereq',
   };
@@ -2266,13 +2277,13 @@ ru: {
   tmpl_dd_none:'не указана (выведи из профиля/спроси)',
   // macroContextBlock strings
   mctx_hdr:        '━━━ 0. МАКРО-РЕЖИМ (обязательно перед оценкой) ━━━',
-  mctx_has_file:   'Прочти SUMMARY LINE из 07_context_card.md.',
+  mctx_has_file:   'Прочти SUMMARY LINE из 07_context_system.md.',
   mctx_has_fresh:  'Если карточка свежая (< 7 дней) — используй готовые значения: Macro / Market / Liquidity / Sentiment режимы + лимиты NBE и Heat.',
   mctx_has_stale:  'Если карточка старше 7 дней или SUMMARY LINE пуст — выполни auto-fetch (шаги ниже) и построй строку самостоятельно.',
-  mctx_no_file:    '07_context_card.md не подключён. Выполни быстрый auto-fetch через поиск:',
+  mctx_no_file:    '07_context_system.md не подключён. Выполни быстрый auto-fetch через поиск:',
   mctx_q1:         '• "S&P 500 price 200 day moving average today" → S&P выше или ниже EMA200?',
   mctx_q2:         '• "VIX volatility index current" → уровень (low<15 / medium 15–22 / high>22)',
-  mctx_q3:         '• "ISM Manufacturing PMI latest 2025" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
+  mctx_q3:         '• "ISM Manufacturing PMI latest" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
   mctx_q4:         '• "US CPI inflation YoY latest" → <2.5% COOLING / 2.5–4% ELEVATED / >4% HOT',
   mctx_q5:         '• "US high yield OAS spread current" → <350 TIGHT / 350–550 NORMAL / >550 WIDE',
   mctx_q6:         '• "CNN Fear Greed index today" → 0–35 RISK-OFF / 35–65 NEUTRAL / 65–100 RISK-ON',
@@ -2566,13 +2577,13 @@ en: {
   tmpl_dd_none:'not specified (derive from profile/ask)',
   // macroContextBlock strings
   mctx_hdr:        '━━━ 0. MACRO REGIME (required before valuation) ━━━',
-  mctx_has_file:   'Read the SUMMARY LINE from 07_context_card.md.',
+  mctx_has_file:   'Read the SUMMARY LINE from 07_context_system.md.',
   mctx_has_fresh:  'If the card is fresh (< 7 days) — use the ready values: Macro / Market / Liquidity / Sentiment regimes + NBE and Heat limits.',
   mctx_has_stale:  'If the card is older than 7 days or SUMMARY LINE is empty — run auto-fetch (steps below) and build the line yourself.',
-  mctx_no_file:    '07_context_card.md is not connected. Run a quick auto-fetch via search:',
+  mctx_no_file:    '07_context_system.md is not connected. Run a quick auto-fetch via search:',
   mctx_q1:         '• "S&P 500 price 200 day moving average today" → Is S&P above or below EMA200?',
   mctx_q2:         '• "VIX volatility index current" → level (low<15 / medium 15–22 / high>22)',
-  mctx_q3:         '• "ISM Manufacturing PMI latest 2025" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
+  mctx_q3:         '• "ISM Manufacturing PMI latest" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
   mctx_q4:         '• "US CPI inflation YoY latest" → <2.5% COOLING / 2.5–4% ELEVATED / >4% HOT',
   mctx_q5:         '• "US high yield OAS spread current" → <350 TIGHT / 350–550 NORMAL / >550 WIDE',
   mctx_q6:         '• "CNN Fear Greed index today" → 0–35 RISK-OFF / 35–65 NEUTRAL / 65–100 RISK-ON',
@@ -2858,13 +2869,13 @@ uk: {
   tmpl_dd_none:'не вказана (виведи з профілю/запитай)',
   // macroContextBlock strings
   mctx_hdr:        '━━━ 0. МАКРО-РЕЖИМ (обов\'язково перед оцінкою) ━━━',
-  mctx_has_file:   'Прочитай SUMMARY LINE з 07_context_card.md.',
+  mctx_has_file:   'Прочитай SUMMARY LINE з 07_context_system.md.',
   mctx_has_fresh:  'Якщо картка свіжа (< 7 днів) — використовуй готові значення: Macro / Market / Liquidity / Sentiment режими + ліміти NBE та Heat.',
   mctx_has_stale:  'Якщо картка старша 7 днів або SUMMARY LINE порожній — виконай auto-fetch (кроки нижче) і побудуй рядок самостійно.',
-  mctx_no_file:    '07_context_card.md не підключений. Виконай швидкий auto-fetch через пошук:',
+  mctx_no_file:    '07_context_system.md не підключений. Виконай швидкий auto-fetch через пошук:',
   mctx_q1:         '• "S&P 500 price 200 day moving average today" → S&P вище або нижче EMA200?',
   mctx_q2:         '• "VIX volatility index current" → рівень (low<15 / medium 15–22 / high>22)',
-  mctx_q3:         '• "ISM Manufacturing PMI latest 2025" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
+  mctx_q3:         '• "ISM Manufacturing PMI latest" → >52 GROWTH / 50–52 NEUTRAL / <50 DOWNTURN',
   mctx_q4:         '• "US CPI inflation YoY latest" → <2.5% COOLING / 2.5–4% ELEVATED / >4% HOT',
   mctx_q5:         '• "US high yield OAS spread current" → <350 TIGHT / 350–550 NORMAL / >550 WIDE',
   mctx_q6:         '• "CNN Fear Greed index today" → 0–35 RISK-OFF / 35–65 NEUTRAL / 65–100 RISK-ON',
@@ -2968,7 +2979,7 @@ function setModel(m) {
 
   // Сбрасываем чекбоксы при смене модели
   ['f02','f03','f04','f06','f07','f08',
-   'm01','m02','m03'].forEach(id => {
+   'm01','m02','m03','m04'].forEach(id => {
     const el = document.getElementById(id);
     if (el) el.checked = false;
   });
@@ -3042,8 +3053,8 @@ const SKILL_META = {
   passport:     { file: '02_investor_passport.md',       label: 'Паспорт инвестора (риск-профиль, психология, ограничения)' },
   constitution: { file: '03_investment_constitution.md', label: 'Конституция (QPTA, Anti-Ruin, Quality Gates, лимиты позиций)' },
   snapshot:     { file: '04_portfolio_snapshot.md',      label: 'Portfolio Snapshot (текущий портфель, Heat, NBE, кэш)' },
-  context:      { file: '07_context_card.md',            label: 'Context Card (макро-режим, рыночный фон, риск-аппетит)' },
-  company:      { file: '06_company_card.md',            label: 'Company Card (бизнес-модель, финансы, ров, Fair Value)' },
+  context:      { file: '07_context_system.md',            label: 'Context System (макро-режим, рыночный фон, риск-аппетит)' },
+  company:      { file: '06_company_analysis_workspace.md',            label: 'Company Workspace (бизнес-модель, финансы, ров, Fair Value)' },
   gates:        { file: '12_quality_gates.md',           label: 'Quality Gates G0-G4 (чеклист допуска перед входом)' },
   rop:          { file: 'ROP_valuation.md',              label: 'ROP Valuation (Bear/Base/Bull по EPS×P/E, alpha-gate vs бенчмарк)' },
   price:        { file: 'Price_power.md',                label: 'Price Power (ценовая сила, PricePowerFactor 0-5)' },
@@ -3055,19 +3066,19 @@ const SKILL_META = {
 };
 
 const SKILL_META_GEMINI = {
-  passport:     { file: '01_pravila.docx',   label: 'Правила / паспорт инвестора (01_pravila.docx)' },
-  constitution: { file: '01_pravila.docx',   label: 'Конституция / QPTA (01_pravila.docx)' },
-  snapshot:     { file: '02_portfel.docx',   label: 'Portfolio Snapshot (02_portfel.docx)' },
-  context:      { file: '02_portfel.docx',   label: 'Context Card (02_portfel.docx)' },
-  company:      { file: '03_analitika.docx', label: 'Company Card (03_analitika.docx)' },
-  gates:        { file: '03_analitika.docx', label: 'Quality Gates (03_analitika.docx)' },
-  rop:          { file: '03_analitika.docx', label: 'ROP Valuation (03_analitika.docx)' },
-  price:        { file: '03_analitika.docx', label: 'Price Power (03_analitika.docx)' },
-  scenario:     { file: '03_analitika.docx', label: 'Scenario Map (03_analitika.docx)' },
-  eureka:       { file: '03_analitika.docx', label: 'EUREKA Earnings Quality (03_analitika.docx)' },
-  lifecycle:    { file: '03_analitika.docx', label: 'Life Cycle & FV Hyperbola (03_analitika.docx)' },
-  report:       { file: '03_analitika.docx', label: 'Final Report Card (03_analitika.docx)' },
-  triage:       { file: '03_analitika.docx', label: 'Idea Triage (03_analitika.docx)' },
+  passport:     { file: 'gem_1_SYSTEM_AND_GOVERNANCE.md',     label: 'Паспорт инвестора (gem_1)' },
+  constitution: { file: 'gem_1_SYSTEM_AND_GOVERNANCE.md',     label: 'Конституция / QPTA (gem_1)' },
+  snapshot:     { file: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md',   label: 'Portfolio Snapshot (gem_2)' },
+  context:      { file: 'gem_3_ANALYSIS_TEMPLATES.md',         label: 'Context Card (gem_3)' },
+  company:      { file: 'gem_3_ANALYSIS_TEMPLATES.md',         label: 'Company Card (gem_3)' },
+  gates:        { file: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md',   label: 'Quality Gates (gem_2)' },
+  rop:          { file: 'gem_4_ANALYTICAL_SKILLS.md',          label: 'ROP Valuation (gem_4)' },
+  price:        { file: 'gem_4_ANALYTICAL_SKILLS.md',          label: 'Price Power (gem_4)' },
+  scenario:     { file: 'gem_3_ANALYSIS_TEMPLATES.md',         label: 'Scenario Map (gem_3)' },
+  eureka:       { file: 'gem_4_ANALYTICAL_SKILLS.md',          label: 'EUREKA Earnings Quality (gem_4)' },
+  lifecycle:    { file: 'gem_4_ANALYTICAL_SKILLS.md',          label: 'Life Cycle & FV Hyperbola (gem_4)' },
+  report:       { file: 'gem_3_ANALYSIS_TEMPLATES.md',         label: 'Final Report Card (gem_3)' },
+  triage:       { file: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md',   label: 'Idea Triage (gem_2)' },
 };
 
 let skillsAutoMode = true;
@@ -3132,63 +3143,63 @@ function buildSkillsBlock() {
   const SKILL_INSTRUCTIONS = {
     passport: {
       block: 'ПРОФИЛЬ И ЛИМИТЫ',
-      file: isG ? '01_pravila.docx' : '02_investor_passport.md',
+      file: isG ? 'gem_1_SYSTEM_AND_GOVERNANCE.md' : '02_investor_passport.md',
       instruction: 'Прочитай риск-профиль, психологические ограничения и правило "я не торгую когда...". ' +
         'Учитывай их при формировании ВЕРДИКТА и уровней входа/выхода.',
     },
     constitution: {
       block: 'ПРАВИЛА И ЛИМИТЫ',
-      file: isG ? '01_pravila.docx' : '03_investment_constitution.md',
+      file: isG ? 'gem_1_SYSTEM_AND_GOVERNANCE.md' : '03_investment_constitution.md',
       instruction: 'Перед выводом проверь: (1) QPTA — качество, вероятность, тайминг, альтернатива; ' +
         '(2) лимиты позиции (Heat, NBE); (3) Anti-Ruin: не предлагай действий запрещённых конституцией.',
     },
     snapshot: {
       block: 'ПОРТФЕЛЬ',
-      file: isG ? '02_portfel.docx' : '04_portfolio_snapshot.md',
+      file: isG ? 'gem_2_PORTFOLIO_AND_DISCIPLINE.md' : '04_portfolio_snapshot.md',
       instruction: 'Проверь: текущий вес тикера в портфеле, свободный Heat, NBE-лимит. ' +
         'Если тикер уже в портфеле — учитывай среднюю цену входа при расчёте действий в таблице сценариев.',
     },
     context: {
       block: 'РЫНОЧНЫЙ КОНТЕКСТ (Блок 1)',
-      file: isG ? '02_portfel.docx' : '07_context_card.md',
+      file: isG ? 'gem_3_ANALYSIS_TEMPLATES.md' : '07_context_system.md',
       instruction: 'Используй текущий макро-режим и риск-аппетит рынка при оценке мультипликаторов ' +
         'в Блоке 1 (Взгляд рынка). Укажи: рынок сейчас risk-on или risk-off, как это влияет на P/E и P/S данного сектора.',
     },
     company: {
       block: 'БИЗНЕС-КАЧЕСТВО (Блоки 1–3)',
-      file: isG ? '03_analitika.docx' : '06_company_card.md',
+      file: isG ? 'gem_3_ANALYSIS_TEMPLATES.md' : '06_company_analysis_workspace.md',
       instruction: 'Заполни или обнови карточку компании: бизнес-модель, конкурентный ров, история FCF. ' +
         'Используй данные карточки как основу для предположений по марже и мультипликаторам в ROP-расчёте.',
     },
     gates: {
       block: 'ДОПУСК К СДЕЛКЕ (перед ИТОГОМ)',
-      file: isG ? '03_analitika.docx' : '12_quality_gates.md',
+      file: isG ? 'gem_2_PORTFOLIO_AND_DISCIPLINE.md' : '12_quality_gates.md',
       instruction: 'Прогони чеклист Quality Gates G0–G4 перед финальным выводом. ' +
         'Если хотя бы один gate FAIL — укажи это в ВЕРДИКТЕ явно и объясни что нужно исправить.',
     },
     rop: {
       block: 'БЛОК 3 — ROP-РАСЧЁТ',
-      file: isG ? '03_analitika.docx' : 'ROP_valuation.md',
+      file: isG ? 'gem_4_ANALYTICAL_SKILLS.md' : 'ROP_valuation.md',
       instruction: 'Применяй точно по скиллу: Price = P/E × EPS = P/S × RPS = P/S × (EPS / Net Margin). ' +
         'Три сценария (Bear/Base/Bull) с явными предположениями по каждой переменной. ' +
         'Проверь консистентность: P/E ≈ P/S / Net Margin. Дай alpha-gate vs SPY за тот же горизонт.',
     },
     price: {
       block: 'БЛОК 2 — ВЗГЛЯД АНАЛИТИКОВ',
-      file: isG ? '03_analitika.docx' : 'Price_power.md',
+      file: isG ? 'gem_4_ANALYTICAL_SKILLS.md' : 'Price_power.md',
       instruction: 'Оцени PricePowerFactor (0–5): может ли компания поднимать цены выше инфляции ' +
         'без потери доли рынка. Используй результат как модификатор Net Margin в ROP-сценариях: ' +
         'высокий Price Power → маржа устойчива или растёт; низкий → маржа под давлением в Bear-сценарии.',
     },
     scenario: {
       block: 'БЛОК 3 + ИТОГ',
-      file: isG ? '03_analitika.docx' : '08_scenario_map.md',
+      file: isG ? 'gem_3_ANALYSIS_TEMPLATES.md' : '08_scenario_map.md',
       instruction: 'Заполни или обнови карту сценариев. Триггеры из карты — используй как основу ' +
         'для раздела ТРИГГЕРЫ в итоговой таблице. Ветки действий из карты → ДЕЙСТВИЕ в таблице сценариев.',
     },
     eureka: {
       block: 'БЛОК 2 — КАЧЕСТВО ПРИБЫЛИ',
-      file: isG ? '03_analitika.docx' : 'EUREKA_test.md',
+      file: isG ? 'gem_4_ANALYTICAL_SKILLS.md' : 'EUREKA_test.md',
       instruction: 'Рассчитай EurekaScore (0–100): QoE = CFO/NI, FCF vs Earnings, Sloan Accrual Ratio, ' +
         'Beneish M-Score, DSO, Inventory Days, SBC/CFO, Capex & Intangibles. ' +
         'Статус Gold/Silver/Bronze/Red Flag выведи в Блоке 2 (Взгляд аналитиков) рядом с EPS-ожиданиями. ' +
@@ -3196,21 +3207,21 @@ function buildSkillsBlock() {
     },
     lifecycle: {
       block: 'БЛОК 3 — МУЛЬТИПЛИКАТОРЫ',
-      file: isG ? '03_analitika.docx' : 'Life _cycle.md',
+      file: isG ? 'gem_4_ANALYTICAL_SKILLS.md' : 'Life _cycle.md',
       instruction: 'Определи стадию компании (EarlyGrowth / Expansion / Shakeout / Maturity / Decline). ' +
         'Используй стадию для калибровки P/E и P/S в ROP-сценариях: ' +
         'EarlyGrowth/Expansion → более высокие мультипликаторы оправданы; Maturity/Decline → сжатие мультипликаторов в Bear.',
     },
     report: {
       block: 'ИТОГ — ФИНАЛЬНАЯ КАРТОЧКА',
-      file: isG ? '03_analitika.docx' : '09_final_report.md',
+      file: isG ? 'gem_3_ANALYSIS_TEMPLATES.md' : '09_final_report.md',
       instruction: 'После всех блоков заполни финальную карточку по шаблону: ' +
         'Q-score (качество бизнеса), V-score (оценка), M-score (моментум), вердикт по роли (Investor/Speculator/Saver), ' +
         'уровни входа/выхода, триггеры инвалидации тезиса.',
     },
     triage: {
       block: 'ПАЙПЛАЙН (только если идея новая)',
-      file: isG ? '03_analitika.docx' : '11_idea_triage.md',
+      file: isG ? 'gem_2_PORTFOLIO_AND_DISCIPLINE.md' : '11_idea_triage.md',
       instruction: 'Если это первый анализ тикера — определи статус идеи по воронке: ' +
         'Inbox → Research → Ready → Capital. Укажи что нужно проверить прежде чем переводить в Ready.',
     },
@@ -3260,7 +3271,7 @@ function onFieldChange() {
   // GPT mode: files live inside ChatGPT Projects — no checkbox gate needed
   const missingReq = sysOn && aiModel !== 'gpt' && (
     aiModel === 'gemini'
-      ? (!getFiles().m01 || !getFiles().m02 || !getFiles().m03)
+      ? (!getFiles().m01 || !getFiles().m02 || !getFiles().m03 || !getFiles().m04)
       : (!getFiles().f02 || !getFiles().f03 || !getFiles().f04)
   );
   document.getElementById('build-btn').disabled = !ticker || missingReq;
@@ -3287,7 +3298,7 @@ function isSystemOn() {
 function getFiles() {
   const get = id => { const el = document.getElementById(id); return el ? el.checked : false; };
   if (aiModel === 'gemini') {
-    return { m01: get('m01'), m02: get('m02'), m03: get('m03') };
+    return { m01: get('m01'), m02: get('m02'), m03: get('m03'), m04: get('m04') };
   }
   if (aiModel === 'gpt') {
     // GPT uses Projects — no checkbox state; return neutral object
@@ -3321,7 +3332,7 @@ function onFilesChange() {
 
   let missingReq, missingOpt;
   if (aiModel === 'gemini') {
-    missingReq = !f.m01 || !f.m02 || !f.m03;
+    missingReq = !f.m01 || !f.m02 || !f.m03 || !f.m04;
     missingOpt = false; // у Gemini все файлы обязательные
   } else {
     missingReq = !f.f02 || !f.f03 || !f.f04;
@@ -3351,9 +3362,10 @@ function systemPromptBlock(files) {
       missing_hdr:  '⛔ ОТСУТСТВУЮЩИЕ (скажи об этом в начале ответа):',
       optional:     'ОПЦИОНАЛЬНЫЕ:',
       rules_gemini: `ПРАВИЛА ИЗ ПРОТОКОЛА (применяй всегда):
-• Соблюдай правила из 01_pravila.docx перед любым ответом
-• Проверяй актуальность снимка портфеля (02_portfel.docx) — не старше 7 дней
-• Для анализа компании используй структуру из 03_analitika.docx
+• Соблюдай правила из gem_1 (System & Governance) перед любым ответом
+• Проверяй актуальность снимка портфеля (gem_2) — не старше 7 дней
+• Для анализа компании используй шаблоны из gem_3 (Analysis Templates)
+• Аналитические скиллы (ROP, Life Cycle, Price Power, Eureka) — в gem_4
 • Данные о рынке ищи через Google Search
 • Запрещено выдумывать числа. "Нет данных" лучше, чем угадывать`,
       rules:        (searchNote) => `ПРАВИЛА ИЗ КОНСТИТУЦИИ (применяй всегда):
@@ -3366,22 +3378,24 @@ ${searchNote}`,
       search_gpt:   '• Данные о рынке ищи через Browsing',
       search_claude:'• Данные о рынке ищи через веб-поиск (tool_use)',
       // file labels
-      m01: '01_pravila.docx (правила/протокол/конституция)',
-      m01x:'01_pravila.docx — НЕ подключён',
-      m02: '02_portfel.docx (снимок портфеля)',
-      m02x:'02_portfel.docx — НЕ подключён',
-      m03: '03_analitika.docx (шаблоны аналитики/карточка компании)',
-      m03x:'03_analitika.docx — НЕ подключён',
+      m01: 'gem_1_SYSTEM_AND_GOVERNANCE.md (правила/протокол/конституция/паспорт)',
+      m01x:'gem_1_SYSTEM_AND_GOVERNANCE.md — НЕ подключён',
+      m02: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md (портфель/журнал/гейты/ROH)',
+      m02x:'gem_2_PORTFOLIO_AND_DISCIPLINE.md — НЕ подключён',
+      m03: 'gem_3_ANALYSIS_TEMPLATES.md (шаблоны анализа/карточка/сценарии/отчёт)',
+      m03x:'gem_3_ANALYSIS_TEMPLATES.md — НЕ подключён',
+      m04: 'gem_4_ANALYTICAL_SKILLS.md (ROP/Life Cycle/Price Power/Eureka)',
+      m04x:'gem_4_ANALYTICAL_SKILLS.md — НЕ подключён',
       f02: '02_investor_passport.md (паспорт инвестора)',
       f02x:'02_investor_passport.md — НЕ подключён',
       f03: '03_investment_constitution.md (конституция)',
       f03x:'03_investment_constitution.md — НЕ подключена',
       f04: '04_portfolio_snapshot.md (снимок портфеля)',
       f04x:'04_portfolio_snapshot.md — НЕ подключён',
-      f07: '07_context_card.md (рыночный контекст — используй SUMMARY LINE)',
-      f07x:'07_context_card.md — НЕ подключён; промпт выполнит auto-fetch режима самостоятельно',
-      f06: '06_company_card.md (карточка компании)',
-      f06x:'06_company_card.md — НЕ подключён, работай без него',
+      f07: '07_context_system.md (рыночный контекст — используй SUMMARY LINE)',
+      f07x:'07_context_system.md — НЕ подключён; промпт выполнит auto-fetch режима самостоятельно',
+      f06: '06_company_analysis_workspace.md (карточка компании)',
+      f06x:'06_company_analysis_workspace.md — НЕ подключён, работай без него',
       f08: '08_scenario_map.md (карта сценариев)',
       f08x:'08_scenario_map.md — НЕ подключён, работай без него',
     },
@@ -3395,9 +3409,10 @@ ${searchNote}`,
       missing_hdr:  '⛔ ВІДСУТНІ (повідом про це на початку відповіді):',
       optional:     'ОПЦІОНАЛЬНІ:',
       rules_gemini: `ПРАВИЛА З ПРОТОКОЛУ (застосовуй завжди):
-• Дотримуйся правил з 01_pravila.docx перед будь-якою відповіддю
-• Перевіряй актуальність знімка портфеля (02_portfel.docx) — не старіше 7 днів
-• Для аналізу компанії використовуй структуру з 03_analitika.docx
+• Дотримуйся правил з gem_1 (System & Governance) перед будь-якою відповіддю
+• Перевіряй актуальність знімка портфеля (gem_2) — не старіше 7 днів
+• Для аналізу компанії використовуй шаблони з gem_3 (Analysis Templates)
+• Аналітичні скіли (ROP, Life Cycle, Price Power, Eureka) — в gem_4
 • Дані про ринок шукай через Google Search
 • Заборонено вигадувати числа. "Немає даних" краще, ніж вгадувати`,
       rules:        (searchNote) => `ПРАВИЛА З КОНСТИТУЦІЇ (застосовуй завжди):
@@ -3410,22 +3425,24 @@ ${searchNote}`,
       search_gpt:   '• Дані про ринок шукай через Browsing',
       search_claude:'• Дані про ринок шукай через веб-пошук (tool_use)',
       // file labels
-      m01: '01_pravila.docx (правила/протокол/конституція)',
-      m01x:'01_pravila.docx — НЕ підключено',
-      m02: '02_portfel.docx (знімок портфеля)',
-      m02x:'02_portfel.docx — НЕ підключено',
-      m03: '03_analitika.docx (шаблони аналітики/картка компанії)',
-      m03x:'03_analitika.docx — НЕ підключено',
+      m01: 'gem_1_SYSTEM_AND_GOVERNANCE.md (правила/протокол/конституція/паспорт)',
+      m01x:'gem_1_SYSTEM_AND_GOVERNANCE.md — НЕ підключено',
+      m02: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md (портфель/журнал/гейти/ROH)',
+      m02x:'gem_2_PORTFOLIO_AND_DISCIPLINE.md — НЕ підключено',
+      m03: 'gem_3_ANALYSIS_TEMPLATES.md (шаблони аналізу/картка/сценарії/звіт)',
+      m03x:'gem_3_ANALYSIS_TEMPLATES.md — НЕ підключено',
+      m04: 'gem_4_ANALYTICAL_SKILLS.md (ROP/Life Cycle/Price Power/Eureka)',
+      m04x:'gem_4_ANALYTICAL_SKILLS.md — НЕ підключено',
       f02: '02_investor_passport.md (паспорт інвестора)',
       f02x:'02_investor_passport.md — НЕ підключено',
       f03: '03_investment_constitution.md (конституція)',
       f03x:'03_investment_constitution.md — НЕ підключено',
       f04: '04_portfolio_snapshot.md (знімок портфеля)',
       f04x:'04_portfolio_snapshot.md — НЕ підключено',
-      f07: '07_context_card.md (ринковий контекст — використовуй SUMMARY LINE)',
-      f07x:'07_context_card.md — НЕ підключено; промпт виконає auto-fetch режиму самостійно',
-      f06: '06_company_card.md (картка компанії)',
-      f06x:'06_company_card.md — НЕ підключено, працюй без нього',
+      f07: '07_context_system.md (ринковий контекст — використовуй SUMMARY LINE)',
+      f07x:'07_context_system.md — НЕ підключено; промпт виконає auto-fetch режиму самостійно',
+      f06: '06_company_analysis_workspace.md (картка компанії)',
+      f06x:'06_company_analysis_workspace.md — НЕ підключено, працюй без нього',
       f08: '08_scenario_map.md (карта сценаріїв)',
       f08x:'08_scenario_map.md — НЕ підключено, працюй без нього',
     },
@@ -3439,9 +3456,10 @@ ${searchNote}`,
       missing_hdr:  '⛔ MISSING (mention this at the start of your reply):',
       optional:     'OPTIONAL:',
       rules_gemini: `PROTOCOL RULES (always apply):
-• Follow the rules from 01_pravila.docx before any response
-• Verify the portfolio snapshot (02_portfel.docx) is not older than 7 days
-• Use the structure from 03_analitika.docx for company analysis
+• Follow the rules from gem_1 (System & Governance) before any response
+• Verify the portfolio snapshot (gem_2) is not older than 7 days
+• Use the templates from gem_3 (Analysis Templates) for company analysis
+• Analytical skills (ROP, Life Cycle, Price Power, Eureka) are in gem_4
 • Look up market data via Google Search
 • Fabricating numbers is forbidden. "No data" is better than guessing`,
       rules:        (searchNote) => `CONSTITUTION RULES (always apply):
@@ -3454,22 +3472,24 @@ ${searchNote}`,
       search_gpt:   '• Look up market data via Browsing',
       search_claude:'• Look up market data via web search (tool_use)',
       // file labels
-      m01: '01_pravila.docx (rules/protocol/constitution)',
-      m01x:'01_pravila.docx — NOT connected',
-      m02: '02_portfel.docx (portfolio snapshot)',
-      m02x:'02_portfel.docx — NOT connected',
-      m03: '03_analitika.docx (analytics templates/company card)',
-      m03x:'03_analitika.docx — NOT connected',
+      m01: 'gem_1_SYSTEM_AND_GOVERNANCE.md (rules/protocol/constitution/passport)',
+      m01x:'gem_1_SYSTEM_AND_GOVERNANCE.md — NOT connected',
+      m02: 'gem_2_PORTFOLIO_AND_DISCIPLINE.md (portfolio/journal/gates/ROH)',
+      m02x:'gem_2_PORTFOLIO_AND_DISCIPLINE.md — NOT connected',
+      m03: 'gem_3_ANALYSIS_TEMPLATES.md (analysis templates/company card/scenarios/report)',
+      m03x:'gem_3_ANALYSIS_TEMPLATES.md — NOT connected',
+      m04: 'gem_4_ANALYTICAL_SKILLS.md (ROP/Life Cycle/Price Power/Eureka)',
+      m04x:'gem_4_ANALYTICAL_SKILLS.md — NOT connected',
       f02: '02_investor_passport.md (investor passport)',
       f02x:'02_investor_passport.md — NOT connected',
       f03: '03_investment_constitution.md (constitution)',
       f03x:'03_investment_constitution.md — NOT connected',
       f04: '04_portfolio_snapshot.md (portfolio snapshot)',
       f04x:'04_portfolio_snapshot.md — NOT connected',
-      f07: '07_context_card.md (market context — use SUMMARY LINE)',
-      f07x:'07_context_card.md — NOT connected; prompt will auto-fetch regime data',
-      f06: '06_company_card.md (company card)',
-      f06x:'06_company_card.md — NOT connected, work without it',
+      f07: '07_context_system.md (market context — use SUMMARY LINE)',
+      f07x:'07_context_system.md — NOT connected; prompt will auto-fetch regime data',
+      f06: '06_company_analysis_workspace.md (company card)',
+      f06x:'06_company_analysis_workspace.md — NOT connected, work without it',
       f08: '08_scenario_map.md (scenario map)',
       f08x:'08_scenario_map.md — NOT connected, work without it',
     }
@@ -3483,6 +3503,7 @@ ${searchNote}`,
     if (files.m01) req.push(t.m01); else missing.push(t.m01x);
     if (files.m02) req.push(t.m02); else missing.push(t.m02x);
     if (files.m03) req.push(t.m03); else missing.push(t.m03x);
+    if (files.m04) req.push(t.m04); else missing.push(t.m04x);
 
     let block = `\n━━━ ${t.hdrGemini} ━━━\n`;
     block += t.workGemini + '\n\n';
@@ -4262,10 +4283,10 @@ ${blocks}`;
   card.style.display = 'block';
   card.scrollIntoView({ behavior: 'smooth', block: 'start' });
 }
-// toggleJudge removed in v2.7 — button builds prompt directly
+// toggleJudge removed in v3.3 — button builds prompt directly
 
 function buildJudgePrompt() {
-  if (aiModel === 'gpt') { buildGptFinalJudgePrompt(); return; }
+  if (aiModel === 'gpt') { buildGptFinalVerdictPrompt(); return; }
 
   const ticker = (document.getElementById('ticker').value || '').trim().toUpperCase();
   const role   = getChip('role-group') || '';
@@ -4342,7 +4363,7 @@ ${p('judge_r4')}`;
 }
 
 
-// ─── TRADE PLAN PROMPT v2.7 (aligned to Trade Plan v2.0 skill) ──────────
+// ─── TRADE PLAN PROMPT v3.3 (aligned to Trade Plan v2.0 skill) ──────────
 function buildTradePrompt() {
   if (aiModel === 'gpt') { buildGptTradePlanPrompt(); return; }
 
@@ -4484,7 +4505,7 @@ ${s('trade_fallback').replace('{TICKER}', ticker)}`;
   renderOutput(prompt);
 }
 
-// ─── GPT-ONLY FUNCTIONS (v2.7) ────────────────────────────────────────────
+// ─── GPT-ONLY FUNCTIONS (v3.3 merged-defensive) ────────────────────────────────────────────
 
 function buildGptDeepSnapshotPrompt() {
   const ticker = (document.getElementById('ticker').value || '').trim().toUpperCase();
@@ -4500,23 +4521,22 @@ function buildGptDeepSnapshotPrompt() {
 
   const prompt = `Work inside my ChatGPT project Deep.
 
-Task: Business Snapshot for ${ticker}.
+Task: run /business_snapshot for ${ticker} using the current engine architecture.
 Workflow stage: Deep -> Quant -> Final -> Trade.
 Current depth mode: ${depth}.
 Narrative language: ${narrativeLang}. Machine-readable YAML blocks must remain in English.
 
-Read by exact file name and use the smallest sufficient set:
-\`business-snapshot.md\`
-\`nsm.md\`
-\`ksf.md\`
-\`thiel-moat.md\`
-\`price-power.md\`
-\`life-cycle.md\`
-\`valuation.md\`
-\`06_company_card.md\`
+Read by exact file name:
+\`14_business_snapshot_engine.md\`
+
+Use if screening / basket classification is needed:
+\`15_screening_and_business_quality_engine.md\`
+
+State files — read if available:
+\`06_company_analysis_workspace.md\`
+\`07_context_system.md\`
 \`08_scenario_map.md\`
 \`09_final_report.md\`
-\`07_context_card_BASE.md\`
 
 Context:
 - ticker: ${ticker}
@@ -4531,21 +4551,34 @@ If REIT, use FFO / NOI / occupancy / lease structure instead of ordinary EPS-onl
 
 Use current primary sources first.
 Label clearly: [FACT], [ASSUMPTION], [VERIFY].
-Do not give Buy/Sell, final clearance, portfolio sizing, QPTA, journal, or trade plan.
-Do not turn this into many micro-reports. Produce one integrated business snapshot.
+Do not give Buy/Sell language, final clearance, portfolio sizing, QPTA, journal, or trade plan.
+Do not split this into several disconnected mini-reports. Produce one integrated Business Snapshot.
+If business clarity is weak, say so explicitly and list what must be resolved before the name can ever get clearance.
+
+Business Clarity gate:
+- High: business formula, hidden variable, cycle, and moat all explainable with evidence.
+- Medium: one of hidden variable / cycle / moat remains partly inferential.
+- Low: revenue engine or hidden variable still unclear → route_to stays QUANT, no skip to FINAL.
+  New entry / add cannot be cleared while Business Clarity = Low.
 
 Output exactly in this order:
-1. Business essence
-2. Revenue / margin engine
-3. North Star metric + 2–3 supporting health metrics
-4. Hidden driver
-5. Cycle position
-6. Real moats and vulnerabilities
-7. What most investors miss
-8. Unresolved questions
-9. DEEP_HANDOFF_TO_QUANT
+1. Business Clarity (High / Medium / Low + why)
+2. Layer 1 — Business Essence (one sentence + analogy + job-to-be-done + economic formula)
+3. Layer 2 — How Money Flows (revenue map + margin profile + cost structure)
+4. Layer 3 — Health Metrics (North Star + 2–3 supporting + what investors miss)
+5. Layer 4 — Hidden Driver (name + mechanism chain + current zone + sensitivity)
+6. Layer 5 — Business Cycle (type + phases + current + next)
+7. Layer 6 — Moats and Vulnerabilities (primary + secondary + synergy + destruction scenario)
+8. Layer 7 — Synthesis (3-sentence thesis + ideal buy scenario)
+9. Routing suggestion (which downstream engines are mandatory / optional)
+10. Unresolved questions
+11. DEEP_HANDOFF_TO_QUANT
 
-For item 9 output this YAML block:
+After rendering, prepare paste-ready STATE_SYNC blocks for:
+- \`06_company_analysis_workspace.md\`: essence, formula, hidden driver, cycle, moat, clarity
+- \`08_scenario_map.md\`: hidden-driver thresholds, cycle triggers, ideal buy conditions
+
+For item 11 output this YAML block:
 \`\`\`yaml
 DEEP_HANDOFF_TO_QUANT:
   ticker: ${ticker}
@@ -4553,33 +4586,34 @@ DEEP_HANDOFF_TO_QUANT:
   goal: ${goal}
   role: ${role}
   horizon: ${horizon}
-  business_model: ""
+  business_clarity: ""
+  business_essence: ""
+  job_to_be_done: ""
+  economic_formula: ""
   primary_earning_engine: ""
-  hidden_driver: ""
+  revenue_map_summary: ""
   north_star_metric: ""
-  key_success_factors:
-    - ""
-  moat_summary:
-    primary: ""
-    secondary: ""
-  price_power_view: ""
-  cycle_stage: ""
-  main_risks:
+  north_star_current_value: ""
+  hidden_driver: ""
+  hidden_driver_current_zone: ""
+  cycle_type: ""
+  cycle_phase: ""
+  cycle_next_phase: ""
+  primary_moat: ""
+  secondary_moat: ""
+  primary_vulnerability: ""
+  basket: ""
+  ideal_buy_conditions:
     - ""
   unresolved_questions:
     - ""
-  quant_tests_required:
-    - risk-metrics
-    - mispricing
-    - rop-valuation
-    - beta-stress-irr
-    - eureka-test
-    - options-overlay-if-relevant
+  routing_suggestion: ""
   route_to: QUANT
 \`\`\`
 
-End with one line: "Next stop: Quant".`;
+Make the wording reusable for \`06_company_analysis_workspace.md\` and \`08_scenario_map.md\`.
 
+End with one line: "Next stop: Quant".`;
   document.getElementById('out-badge').className = 'output-badge badge-std';
   document.getElementById('out-badge').textContent = 'Deep';
   document.getElementById('out-label').textContent = `${ticker} · Business Snapshot`;
@@ -4600,32 +4634,34 @@ function buildGptQuantStockReportPrompt() {
 
   const depthRule =
     depth === 'lite'
-      ? 'Keep it compact: executive summary + core risk + mispricing + ROP + reconciler block.'
+      ? 'Keep it compact: freshness + screening + Eureka + ROP + risk + execution overlay + handoff. Skip Engine 16 and Engine 19 MPS unless critical.'
       : depth === 'pro'
-      ? 'Run the full stock-report stack: risk + mispricing + ROP + stress + earnings quality + options overlay if relevant + full reconciler block.'
-      : 'Run the standard stock-report stack: data quality + risk + mispricing + ROP + stress + earnings quality + reconciler block.';
+      ? 'Run the full route 15 -> 17 -> 18 -> 16 -> 19. Include Biological Moat overlay if habit/status/fear moat. Options overlay only when clearly relevant.'
+      : 'Run the standard route 15 -> 17 -> 18 -> 16 -> 19 with one integrated conclusion and a strict handoff.';
 
   const prompt = `Work inside my ChatGPT project Quant.
 
-Task: build one consolidated technical Stock Report for ${ticker}.
+Task: build one consolidated Stock Report for ${ticker} using the current engine stack.
 Workflow stage: Deep -> Quant -> Final -> Trade.
 Current depth mode: ${depth}.
 Narrative language: ${narrativeLang}. Machine-readable YAML blocks must remain in English.
 
 Read by exact file name:
-\`risk-metrics.md\`
-\`mispricing.md\`
-\`rop-valuation.md\`
-\`beta-stress-irr.md\`
-\`eureka-test.md\`
-\`options-constructor.md\`
-\`trade-plan.md\`
-\`investment-constitution.md\`
+\`20_stock_report_master.md\`
+\`15_screening_and_business_quality_engine.md\`
+\`17_accounting_quality_engine.md\`
+\`18_valuation_and_resilience_engine.md\`
+\`16_quant_risk_engine.md\`
+\`19_execution_and_derivatives_engine.md\`
+\`03_investment_constitution.md\`
+\`06_company_analysis_workspace.md\`
+\`07_context_system.md\`
+\`08_scenario_map.md\`
 
-Use only when clearly relevant:
-\`biological-moat.md\`
-\`fallen-angel.md\`
-\`halo-screener.md\`
+Use if available:
+\`04_portfolio_snapshot.md\`
+\`21_options_strategy_engine.md\`
+\`22_options_market_metrics.md\`
 
 Context:
 - ticker: ${ticker}
@@ -4640,7 +4676,9 @@ DEEP_HANDOFF_TO_QUANT:
   [paste here]
 \`\`\`
 
-If the Deep handoff is missing, continue with live sources but list missing qualitative inputs under missing_fields[].
+If the Deep handoff is missing, continue with live sources but list all missing qualitative inputs under missing_fields[].
+If Deep handoff is available, pass business_clarity, hidden_driver, cycle_type, and cycle_phase
+to Engine 18 as structural_inputs.
 
 If instrument=auto, determine first whether this is stock, ETF, or REIT.
 If ETF, treat it as a vehicle / holdings / flows / liquidity / concentration problem.
@@ -4652,27 +4690,33 @@ Do not do journal enforcement.
 Do not redirect this task to Deep just because it is broad. This button is the Quant stock-report mode.
 ${depthRule}
 
-Run in this order:
-1. Data quality and live-input check
-2. Market-implied / backsolve view when possible
-3. Risk block
-4. Mispricing / forced-flow block
-5. ROP valuation corridor
-6. Stress / fragility block
-7. Earnings quality block
-8. Options overlay only if relevant and data exists
-9. Technical Action Card
-10. QUANT_HANDOFF_TO_FINAL
+Mandatory operating rules:
+- Respect the route 15 -> 17 -> 18 -> 16 -> 19.
+- If Business Clarity = Low from Deep handoff, Engine 18 must cap decision_hint at HOLD or STOP.
+  Do not present aggressive entry language when the business is not yet understood.
+- TA is optional. If TA data is not loaded, write exactly: "TA not loaded — use only fundamental levels."
+  Do not invent technical levels. Set ta_loaded: true in YAML only when real TA source data was used.
+- If MOS < 15% and MPS > 55, default posture = WAIT unless you state an explicit exceptional reason.
 
-Technical Action Card must show:
-- technical verdict: BUY / HOLD / STOP
-- value zone
-- tactical entry zone
-- invalidation level
-- key triggers
-- technical sizing or REVIEW_MISSING_CAPS
+Alpha gate math (annualized, not mixed-horizon):
+  Annualized_EV_return = (EV_price / Price_now)^(1 / N) − 1
+  Annualized_alpha_pp = 100 × (Annualized_EV_return − SPY_expected_return)
+  Alpha gate = PASS if alpha_pp >= +2.0 pp, else FAIL.
+  SPY_expected_return default = 8%/year.
+  N = horizon in years from the ROP model or project state.
+  If horizon is not numeric or not specified, use N = 5 years as default.
 
-For item 10 output this YAML block:
+Output exactly in this order:
+1. Freshness and data-quality check
+2. Screening / basket / special-case flags (Engine 15)
+3. Eureka accounting-quality block (Engine 17)
+4. ROP valuation corridor + alpha gate (Engine 18)
+5. Quant risk block (Engine 16, when material)
+6. Execution / MPS / technical overlay (Engine 19, when relevant)
+7. Integrated quant conclusion
+8. QUANT_HANDOFF_TO_FINAL
+
+For item 8 output this YAML block:
 \`\`\`yaml
 QUANT_HANDOFF_TO_FINAL:
   ticker: ${ticker}
@@ -4680,17 +4724,20 @@ QUANT_HANDOFF_TO_FINAL:
   goal: ${goal}
   role: ${role}
   horizon: ${horizon}
-  decision: BUY|HOLD|STOP
+  business_clarity: ""
+  decision_hint: BUY|HOLD|STOP
   basket: ""
-  fv_ring:
-    pess: null
-    real_lo: null
-    mid: null
-    real_hi: null
-    opt: null
-  irr_base_pct: null
-  irr_stress_pct: null
-  atr14: null
+  eureka_score: null
+  eureka_status: ""
+  bear_price: null
+  base_price: null
+  bull_price: null
+  expected_price: null
+  annualized_ev_return_pct: null
+  annualized_alpha_pp: null
+  alpha_gate: PASS|FAIL|NA
+  risk_rating: LOW|MODERATE|HIGH|EXTREME
+  vol_regime: ""
   beta: null
   cvar_95: null
   mps_score: null
@@ -4699,8 +4746,8 @@ QUANT_HANDOFF_TO_FINAL:
   support_1: null
   support_2: null
   breakout_level: null
-  technical_entry_zone: ""
-  invalidation_level: ""
+  invalidation_level: null
+  ta_loaded: false
   warnings:
     - ""
   missing_fields:
@@ -4716,7 +4763,7 @@ End with one line: "Next stop: Final".`;
   renderOutput(prompt);
 }
 
-function buildGptFinalJudgePrompt() {
+function buildGptFinalVerdictPrompt() {
   const ticker = (document.getElementById('ticker').value || '').trim().toUpperCase();
   if (!ticker) { alert('Enter ticker first.'); return; }
   setGptStep('final');
@@ -4730,25 +4777,24 @@ function buildGptFinalJudgePrompt() {
 
   const prompt = `Work inside my ChatGPT project Final.
 
-Task: audit the pasted Quant stock report and decide whether ${ticker} can advance to Trade.
+Task: run /final_verdict for ${ticker} and render the official one-page decision card.
 Workflow stage: Deep -> Quant -> Final -> Trade.
 Current depth mode: ${depth}.
 Narrative language: ${narrativeLang}. Machine-readable YAML blocks must remain in English.
 
 Read by exact file name:
-\`02_investor_passport.md\`
+\`23_final_verdict_card.md\`
 \`03_investment_constitution.md\`
 \`04_portfolio_snapshot.md\`
-\`07_context_card.md\`
+\`06_company_analysis_workspace.md\`
+\`07_context_system.md\`
+\`08_scenario_map.md\`
+\`09_final_report.md\`
 \`10_decision_journal.md\`
-\`12_quality_gates.md\`
-\`13_roh_scoreboard.md\`
-\`14_alerts_builder.md\`
 
 Use if available:
-\`06_company_card_${ticker}.md\`
-\`08_scenario_map_${ticker}.md\`
-\`09_final_report_${ticker}.md\`
+\`19_execution_and_derivatives_engine.md\`
+\`02_investor_passport.md\`
 
 Context:
 - ticker: ${ticker}
@@ -4763,51 +4809,126 @@ QUANT_HANDOFF_TO_FINAL:
   [paste here]
 \`\`\`
 
-Optional: paste the full Quant stock report below if useful.
+Optional supporting input:
+- paste the full Quant stock report
+- paste the current Business Snapshot handoff if useful
 
+This stage is the terminal synthesis layer.
 Do not rebuild the thesis from scratch.
-Audit in this order:
-1. freshness of \`04_portfolio_snapshot.md\` and \`07_context_card.md\`
-2. Constitution / QPTA / portfolio limits
-3. Quality Gates
-4. role fit / concentration / heat / current position context
-5. scenario adequacy
-6. whether the idea can advance to Trade
+Do not write a trade plan.
+Do not bypass the Constitution.
+Do not use public labels like STRONG BUY / BUY / SELL / PASS / AVOID.
 
-If something fails, do not force it into Trade.
+Audit in this order:
+1. freshness of \`04_portfolio_snapshot.md\` and \`07_context_system.md\`
+2. Constitution, portfolio limits, and role fit
+3. Business Clarity and structural business view from \`06_company_analysis_workspace.md\`
+4. Scenario consistency from \`08_scenario_map.md\`
+5. valuation, risk, and MPS / flow posture from the Quant handoff
+6. official verdict label and conditions for next step
+
+═══ Q / V / M SCORING RUBRIC ═══
+
+Score each axis from 0 to 5:
+
+Q — Quality:
+  Use: business clarity, moat evidence, accounting quality, leverage, red flags.
+  5 = Business Clarity High, moat supported, Eureka Gold/Silver, no critical balance-sheet issue.
+  3 = quality mixed or one serious unresolved issue.
+  0–1 = Business Clarity Low, Eureka Red Flag, or structural damage likely.
+
+V — Valuation:
+  Use: Base target vs current price, margin of safety, annualized alpha vs SPY, scenario asymmetry.
+  5 = annualized alpha >= +4 pp and margin of safety >= 15%.
+  3 = alpha around 0 to +4 pp or margin of safety 5–15%.
+  1 = negative alpha or current price above Base with little cushion.
+
+M — Market / Momentum / Microstructure:
+  Use: context regime from 07, technical posture if available, vol regime, risk rating, MPS/flow.
+  5 = supportive regime, constructive trend, risk not above MODERATE, MPS not elevated.
+  3 = mixed regime or mixed trend / flow inputs.
+  1 = hostile regime, broken trend, EXTREME risk, or MPS High/Extreme.
+
+Verdict mapping:
+  Q + V + M >= 11 -> CLEAR+
+  Q + V + M  8–10 -> CLEAR
+  Q + V + M  6–7  -> WATCH
+  Q + V + M  4–5  -> NO-CLEARANCE
+  Q + V + M <= 3  -> BLOCK
+
+═══ OVERRIDE RULES ═══
+Apply these even if the score is high:
+- stale 04_portfolio_snapshot.md or 07_context_system.md → BLOCK for new risk
+- Business Clarity = Low → max NO-CLEARANCE
+- Eureka = Red Flag → max NO-CLEARANCE for new entry; max WATCH for hold/review
+- Alpha gate = FAIL → max WATCH
+- Risk rating = EXTREME → max WATCH until risk budget solved
+- MPS = High/Extreme with weak margin of safety → max WATCH
+- Constitution / QPTA failure → NO-CLEARANCE or BLOCK depending on severity
+- No journal entry → nothing may be described as executed
+
+═══ ALPHA GATE MATH ═══
+Use annualized math, not mixed-horizon:
+  EV_price = Σ(weight_i × Target_i)
+  Annualized_EV_return = (EV_price / Price_now)^(1 / N) − 1
+  Annualized_alpha_pp = 100 × (Annualized_EV_return − SPY_expected_return)
+  Alpha gate = PASS if alpha_pp >= +2.0 pp, else FAIL.
+  SPY_expected_return default = 8%/year.
+  N = horizon in years from the ROP model or project state.
+  If horizon is not numeric or not specified, use N = 5 years as default.
 
 Output exactly in this order:
-1. Final Gate Verdict: CLEAR / REVIEW FIRST / NOT CLEAR
-2. Failed or conditional gates
-3. What must be fixed before Trade
-4. FINAL_HANDOFF_TO_TRADE
+1. Official Verdict: CLEAR+ / CLEAR / WATCH / NO-CLEARANCE / BLOCK
+   Q [_/5]  V [_/5]  M [_/5]  Total [_/15] — one-line rationale
+2. Action Posture:
+   - New risk: [allowed / conditional / blocked]
+   - Existing position: [hold / reduce / hedge / exit only if triggered / n.a.]
+   - Required next condition: [single line]
+3. Entry / accumulation levels (fundamental + technical if loaded)
+4. Exit / trim levels + thesis-break event
+5. Business in 3 sentences (from 06 workspace)
+6. Moat (primary / secondary / threat / horizon)
+7. Red flags (accounting / balance sheet / ROIC / dilution / cycle)
+8. Pricing power (above inflation? + evidence + threat)
+9. Risk + Flow:
+   - Risk rating: [LOW / MODERATE / HIGH / EXTREME]
+   - Vol regime: [LOW / NORMAL / HIGH / EXTREME / n.a.]
+   - MPS / flow: [score + direction / n.a.]
+10. ROP scenario table:
+    - Horizon, EV price, EV return, annualized alpha vs SPY, alpha gate
+    - Bear / Base / Bull: prob, target, vs now, what must happen
+11. Protocol flags: G0 freshness, Business Clarity, QPTA, Class, Journal required, Next review
+12. Conditions / blockers / triggers
+13. FINAL_VERDICT_HANDOFF_TO_TRADE
 
-For item 4 output this YAML block:
+For item 13 output this YAML block:
 \`\`\`yaml
-FINAL_HANDOFF_TO_TRADE:
+FINAL_VERDICT_HANDOFF_TO_TRADE:
   ticker: ${ticker}
   instrument: ${instrument}
   goal: ${goal}
   role: ${role}
   horizon: ${horizon}
-  route_to: TRADE|QUANT|DEEP|FINAL
-  clearance: CLEAR|REVIEW FIRST|NOT CLEAR
+  official_verdict: CLEAR+|CLEAR|WATCH|NO-CLEARANCE|BLOCK
+  route_to: TRADE|FINAL|QUANT|DEEP
   allowed_plan_type: entry_plan|add_plan|management_plan|trim_plan|exit_plan|WAIT|BLOCKED
   decision: BUY|HOLD|STOP
-  gate_failures:
-    - ""
-  required_fixes:
-    - ""
-  portfolio:
-    current_weight_pct: null
-    shares_held: null
-    avg_cost: null
-    role_cap_pct: null
-    global_cap_pct: null
-    heat_status: ""
-  execution_constraints:
-    - ""
-  reconciler:
+  business_clarity: ""
+  eureka_status: ""
+  valuation:
+    bear_price: null
+    base_price: null
+    bull_price: null
+    expected_price: null
+    annualized_ev_return_pct: null
+    annualized_alpha_pp: null
+    alpha_gate: PASS|FAIL|NA
+  risk:
+    rating: ""
+    vol_regime: ""
+    flow_posture: ""
+    mps_score: null
+  execution_inputs:
     basket: ""
     fv_ring:
       pess: null
@@ -4815,30 +4936,50 @@ FINAL_HANDOFF_TO_TRADE:
       mid: null
       real_hi: null
       opt: null
-    irr_base_pct: null
-    irr_stress_pct: null
     atr14: null
-    mps_score: null
     support_1: null
     support_2: null
     breakout_level: null
+    invalidation_level: null
+  portfolio:
+    current_weight_pct: null
+    shares_held: null
+    avg_cost: null
+    role_cap_pct: null
+    global_cap_pct: null
+    heat_status: ""
+  blockers:
+    - ""
+  conditions_to_clear:
+    - ""
+  thesis_break_conditions:
+    - ""
   journal_required: true
   missing_fields:
     - ""
 \`\`\`
 
 Rules:
-- mirror values from live project files and the Quant handoff
-- do not invent missing fields
-- if verdict is NOT CLEAR, route_to must not be TRADE
-- if route_to is QUANT or DEEP, say exactly what must be recomputed
+- If 04 or 07 is stale for new capital decisions, do not grant CLEAR or CLEAR+ for new entry/add.
+- If official_verdict is NO-CLEARANCE or BLOCK, route_to must not be TRADE.
+- Mirror values from project files and the Quant handoff.
+- Do not invent missing fields.
+- Render the full card in a form ready to paste into 09_final_report.md.
 
-End with one line: either "Next stop: Trade" or "Return to Quant/Deep".`;
+End with one line based on verdict:
+- CLEAR+ / CLEAR  → "Next stop: Trade — clearance granted"
+- WATCH           → "Hold at Final — required condition: [state it]"
+- NO-CLEARANCE    → "Return to [Quant/Deep] — fix: [state it]"
+- BLOCK           → "Blocked — update [04/07] first, then return to Final"`;
 
   document.getElementById('out-badge').className = 'output-badge badge-judge';
   document.getElementById('out-badge').textContent = 'Final';
-  document.getElementById('out-label').textContent = `${ticker} · Judge Prompt`;
+  document.getElementById('out-label').textContent = `${ticker} · Final Verdict`;
   renderOutput(prompt);
+}
+
+function buildGptFinalJudgePrompt() {
+  buildGptFinalVerdictPrompt();
 }
 
 function buildGptTradePlanPrompt() {
@@ -4875,18 +5016,22 @@ function buildGptTradePlanPrompt() {
 
   const prompt = `Work inside my ChatGPT project Trade.
 
-Task: build an execution document only for ${ticker}.
+Task: build an execution document only for ${ticker} using the current execution layer.
 Workflow stage: Deep -> Quant -> Final -> Trade.
 Current depth mode: ${depth}.
 Narrative language: ${narrativeLang}. Machine-readable YAML blocks must remain in English.
 
 Read by exact file name:
-\`trade-plan.md\`
+\`19_execution_and_derivatives_engine.md\`
+\`03_investment_constitution.md\`
+\`04_portfolio_snapshot.md\`
+\`08_scenario_map.md\`
+\`10_decision_journal.md\`
 
 Use if available:
-\`options-constructor.md\`
-\`risk-metrics.md\`
-\`investment-constitution.md\`
+\`09_final_report.md\`
+\`21_options_strategy_engine.md\`
+\`22_options_market_metrics.md\`
 
 Context:
 - ticker: ${ticker}
@@ -4897,28 +5042,37 @@ Context:
 
 Controlling input — paste this block first:
 \`\`\`yaml
-FINAL_HANDOFF_TO_TRADE:
+FINAL_VERDICT_HANDOFF_TO_TRADE:
   [paste here]
 \`\`\`
 
 Optional supporting input:
 - paste \`QUANT_HANDOFF_TO_FINAL\`
-- or paste the full Quant stock report if a field needs clarification
+- paste the Final Verdict card from \`09_final_report.md\`
+- paste the current scenario block if execution levels need clarification
 
 This project is execution-only.
 Do not rebuild the thesis.
-Do not run final clearance again.
+Do not rerun Final Verdict.
 Do not invent missing upstream fields.
 No analyst-consensus fallback. Missing upstream blocks = REVIEW, not guesswork.
 
+MPS overlay rule (from Engine 19 Section E):
+- If mps_score >= 60 AND direction = Squeeze → add squeeze-entry note, consider tighter stop
+- If mps_score >= 60 AND direction = Fire-sale → add fire-sale warning, consider waiting
+- If mps_score < 40 → no flow adjustment needed
+- If MOS < 15% AND MPS > 55 → default posture WAIT or reduce aggression
+
 Hard rules:
-- if FINAL_HANDOFF_TO_TRADE.clearance != CLEAR, do not produce READY
-- if FINAL_HANDOFF_TO_TRADE.route_to != TRADE, do not produce READY
+- no execution claim without a journal-ready line for \`10_decision_journal.md\`
+- if official_verdict is BLOCK or NO-CLEARANCE, do not produce READY
+- if route_to != TRADE, do not produce READY
 - do not invent \`fv_ring\`, \`atr14\`, \`role_cap_pct\`, \`global_cap_pct\`, \`current_weight_pct\`, \`shares_held\`, or \`planned_fill_price\`
 - if options data is unavailable, provide stock-only execution or structure logic only
 - if key inputs are missing, return REVIEW or BLOCKED and list missing_fields[]
 
-Resolve plan_type from decision × goal:
+Resolve plan_type from FINAL_VERDICT_HANDOFF_TO_TRADE.allowed_plan_type first.
+If it is missing, use decision × goal:
 - BUY + first_buy -> entry_plan
 - BUY + add_to_position -> add_plan
 - BUY + hold_review -> management_plan
@@ -4932,10 +5086,12 @@ Resolve plan_type from decision × goal:
 
 Output exactly in this order:
 1. Status: READY / REVIEW / BLOCKED
-2. Trade Card
-3. Full YAML contract following \`trade-plan.md\`
-4. validation_flags[] / warning_flags[] / missing_fields[]
-5. One-line next step
+2. Execution plan (entry, stop, targets, trim, size, review date, alerts)
+3. MPS block (if mps_score available and >= 40)
+4. Journal entry block for \`10_decision_journal.md\`
+5. Full YAML contract following the execution engine
+6. validation_flags[] / warning_flags[] / missing_fields[]
+7. One-line next step
 
 If a provisional scaffold is unavoidable, mark it [ASSUMPTION] and keep status REVIEW, never READY.
 
